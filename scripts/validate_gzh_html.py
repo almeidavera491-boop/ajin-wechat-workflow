@@ -86,6 +86,11 @@ def check_html(html: str) -> dict:
 
 
 def main():
+    # Windows 控制台用 GBK 打印 emoji 会报错，强制 UTF-8 输出
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     if len(sys.argv) < 2:
         print("用法: python validate_gzh_html.py <file.html>")
         sys.exit(1)
@@ -97,7 +102,7 @@ def main():
     result = check_html(html)
 
     print("=" * 50)
-    print("微信公众号 HTML 合规校验")
+    print("WeChat HTML compliance check")
     print("=" * 50)
     for err in result["errors"]:
         print(f"  [ERROR] {err}")
