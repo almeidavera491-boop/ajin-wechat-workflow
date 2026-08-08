@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 500px; height: 500px;
+    background: linear-gradient(135deg, #12372a 0%, #1f6f5f 55%, #2e8a74 100%);
+    font-family: "Segoe UI", Arial, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+  }
+  .circle {
+    position: absolute; right: -60px; top: -60px;
+    width: 220px; height: 220px; border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.10);
+  }
+  .circle2 {
+    position: absolute; left: -40px; bottom: -70px;
+    width: 180px; height: 180px; border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+  .name {
+    font-size: 120px; font-weight: 800; color: #ffffff;
+    letter-spacing: 8px; text-shadow: 0 4px 20px rgba(0,0,0,0.18);
+    line-height: 1;
+  }
+  .tagline {
+    margin-top: 32px;
+    font-size: 26px; color: rgba(255,255,255,0.82); letter-spacing: 6px;
+  }
+</style>
+</head>
+<body>
+  <div class="circle"></div>
+  <div class="circle2"></div>
+  <div class="name">{{NAME}}</div>
+  <div class="tagline">{{TAGLINE}}</div>
+</body>
+</html>

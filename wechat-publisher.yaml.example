@@ -1,0 +1,31 @@
+# ============================================================
+# wechat-publisher 配置示例（公开版）
+# 使用方法：复制本文件为 wechat-publisher.yaml，填入你自己的凭证
+#   cp wechat-publisher.yaml.example wechat-publisher.yaml
+#
+# ⚠️ 安全提醒：
+#   - wechat-publisher.yaml 包含你的 AppSecret 密钥，已被 .gitignore 忽略
+#   - 切勿把真实 yaml 提交到公开仓库
+#   - 配置步骤详见 配置指南.md
+# ============================================================
+
+default: main
+
+accounts:
+  main:
+    name: "（你的公众号名称）"
+    app_id: "wx请填写你的AppID"
+    app_secret: "请填写你的AppSecret"
+    author: "阿金"
+    theme: "doctor-learn"          # 专属主题（assets/themes/doctor-learn.json）
+    image_style: "hand-drawn-blue" # 封面图风格
+    newspic_image_style: "infographic-warm"
+    voice: |
+      你的公众号人设描述：身份、语气、风格要求、禁忌。
+
+# 封面图生成（模块卡已改为 HTML 组件，正文不依赖 AI 生图）
+image_generation:
+  generator: ""
+
+integrations:
+  wechatsync_mcp_token: ""

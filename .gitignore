@@ -1,0 +1,31 @@
+# ===== 敏感信息：绝不上传 =====
+# 公众号配置（含 AppID/AppSecret 密钥）
+wechat-publisher.yaml
+
+# access_token 缓存（含令牌）
+.token_cache*.json
+scripts/.token_cache*.json
+
+# ===== 内容与素材（仅工具+文档，不含内容）=====
+文章/
+素材库/
+复盘/
+风格样张/
+templates/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 卡片输出 =====
+assets/cards/output/
+
+# ===== 本地日志/临时 =====
+*.log
+/tmp/

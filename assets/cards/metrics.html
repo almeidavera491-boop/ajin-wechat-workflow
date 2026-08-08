@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 750px; height: 720px;
+    background: linear-gradient(160deg, #f7fbf9 0%, #eaf4f0 100%);
+    font-family: "Segoe UI", Arial, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+    padding: 60px 70px;
+    position: relative; overflow: hidden;
+  }
+  .title {
+    font-size: 36px; font-weight: 800; color: #12372a;
+    letter-spacing: 1px;
+  }
+  .title-bar {
+    width: 50px; height: 4px; background: #e08a3c;
+    border-radius: 2px; margin-top: 16px; margin-bottom: 44px;
+  }
+  .metric-row {
+    display: flex; align-items: baseline;
+    padding: 26px 0;
+    border-bottom: 1px solid #d3e4dc;
+  }
+  .metric-row:last-child { border-bottom: none; }
+  .number {
+    font-size: 64px; font-weight: 800; color: #1f6f5f;
+    font-variant-numeric: tabular-nums; letter-spacing: 1px;
+    min-width: 150px;
+  }
+  .number em { font-size: 36px; font-style: normal; font-weight: 700; }
+  .desc {
+    font-size: 30px; color: #3d5a4e; line-height: 1.5;
+    margin-left: 24px; font-weight: 500;
+  }
+</style>
+</head>
+<body>
+  <div class="title">{{TITLE}}</div>
+  <div class="title-bar"></div>
+  {{METRICS}}
+</body>
+</html>

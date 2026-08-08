@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 900px; height: 383px;
+    background: linear-gradient(135deg, #12372a 0%, #1f6f5f 55%, #2e8a74 100%);
+    font-family: "Segoe UI", Arial, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+    padding: 60px 70px;
+    position: relative;
+    overflow: hidden;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .accent {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 14px;
+    background: linear-gradient(180deg, #e08a3c, #f2c078);
+  }
+  .title {
+    font-size: 46px; font-weight: 800; color: #ffffff; line-height: 1.4;
+    letter-spacing: 1px; position: relative; z-index: 1;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  }
+  .sub {
+    margin-top: 24px;
+    font-size: 22px; color: rgba(255,255,255,0.75); letter-spacing: 2px;
+    position: relative; z-index: 1;
+  }
+  .circle {
+    position: absolute; right: -40px; top: -40px;
+    width: 220px; height: 220px; border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.12);
+  }
+  .circle2 {
+    position: absolute; right: 60px; bottom: -60px;
+    width: 160px; height: 160px; border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+</style>
+</head>
+<body>
+  <div class="accent"></div>
+  <div class="circle"></div>
+  <div class="circle2"></div>
+  <div class="title">{{TITLE}}</div>
+  <div class="sub">{{SUB}}</div>
+</body>
+</html>
